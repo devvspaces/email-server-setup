@@ -1,0 +1,93 @@
+site_name: Email Server Setup Guide
+site_description: Complete guide for setting up an email server on AWS with Postfix, Dovecot, DKIM, and more
+site_author: Your Name
+
+theme:
+  name: material
+  palette:
+    # Light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Overview: getting-started/overview.md
+      - Prerequisites: getting-started/prerequisites.md
+      - AWS Setup: getting-started/aws-setup.md
+  - DNS Configuration:
+      - DNS Records Overview: dns/overview.md
+      - A and MX Records: dns/a-mx-records.md
+      - SPF Record: dns/spf-record.md
+      - PTR Record: dns/ptr-record.md
+  - Mail Server Installation:
+      - Initial Setup: installation/initial-setup.md
+      - Installing Postfix: installation/postfix.md
+      - Installing Dovecot: installation/dovecot.md
+      - Understanding Dovecot: installation/dovecot-explained.md
+  - Security & Encryption:
+      - SSL/TLS with Let's Encrypt: security/ssl-tls.md
+  - Email Authentication:
+      - DKIM Setup: authentication/dkim.md
+      - DMARC Setup: authentication/dmarc.md
+      - SPF Explained: authentication/spf-explained.md
+  - Testing:
+      - Testing SMTP: testing/smtp-testing.md
+      - Verification: testing/verification.md
+      - Mail Tester: testing/mail-tester.md
+  - Usage:
+      - SMTP Connection Details: usage/connection-details.md
+      - Python Example: usage/python-example.md
+      - Creating Mail Users: usage/creating-users.md
+  - Reference:
+      - Quick Reference: reference/quick-reference.md
+      - Troubleshooting: reference/troubleshooting.md
+      - Important Files: reference/important-files.md
+      - Port Reference: reference/ports.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yourusername/email-server-setup
